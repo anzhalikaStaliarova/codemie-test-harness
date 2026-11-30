@@ -57,7 +57,7 @@ def _wait_until_rolled_up(analytics_utils, seed: ClaudeCodeTurnsSeed) -> None:
 @pytest.mark.parametrize(
     "scenario",
     [
-        "subagent-hand-back",
+        pytest.param("subagent-hand-back", marks=pytest.mark.sanity),
         "unanswered-task-notification",
         "answered-task-notification",
         "parallel-subagent-hand-backs",

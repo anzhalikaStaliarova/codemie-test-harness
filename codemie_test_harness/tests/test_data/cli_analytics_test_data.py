@@ -1002,7 +1002,12 @@ STLC_LABEL = "STLC Factory (QA factory)"
 
 # (skill that starts the session, framework label the Sessions view must show)
 DELIVERY_FRAMEWORK_CASES = [
-    pytest.param("stlc-factory:suite-health", STLC_LABEL, id="stlc-suite-health"),
+    pytest.param(
+        "stlc-factory:suite-health",
+        STLC_LABEL,
+        id="stlc-suite-health",
+        marks=pytest.mark.sanity,
+    ),
     pytest.param("stlc-factory:exploratory", STLC_LABEL, id="stlc-exploratory"),
     pytest.param("stlc-feature", STLC_LABEL, id="stlc-feature"),
     pytest.param("stlc-factory:stlc-foundation", STLC_LABEL, id="stlc-foundation"),
@@ -1012,7 +1017,7 @@ DELIVERY_FRAMEWORK_CASES = [
         id="control-sdlc-factory",
     ),
     pytest.param("superpowers:brainstorming", "Superpowers", id="control-superpowers"),
-    pytest.param(None, "Pure chat", id="control-no-skill"),
+    pytest.param(None, "Pure chat", id="control-no-skill", marks=pytest.mark.sanity),
 ]
 
 

@@ -74,6 +74,7 @@ def test_copilot_session_is_classified_by_its_route(
     )
 
 
+@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.api
 def test_overview_counts_routed_copilot_cost_as_api_spend(

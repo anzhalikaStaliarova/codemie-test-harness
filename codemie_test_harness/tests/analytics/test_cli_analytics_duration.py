@@ -31,6 +31,7 @@ def duration_sessions(seed_cli_sessions):
     return list(seed_cli_sessions(get_duration_session_seeds()).values())
 
 
+@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.oss_standalone
 @pytest.mark.api

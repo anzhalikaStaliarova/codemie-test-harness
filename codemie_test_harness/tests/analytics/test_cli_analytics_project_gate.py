@@ -135,7 +135,9 @@ def test_project_context_class_is_discarded_or_accepted(gate_context, case, comb
     assert_context_outcome(response, combo, batch, case.reason)
 
 
-@pytest.mark.parametrize("combo", [E1, E2, E7], ids=combo_id)
+@pytest.mark.parametrize(
+    "combo", [E1, E2, pytest.param(E7, marks=pytest.mark.sanity)], ids=combo_id
+)
 def test_existing_project_without_access_is_indistinguishable_from_unknown(
     gate_context, combo
 ):
@@ -169,7 +171,9 @@ def test_existing_project_without_access_is_indistinguishable_from_unknown(
     )
 
 
-@pytest.mark.parametrize("combo", [E1, E7], ids=combo_id)
+@pytest.mark.parametrize(
+    "combo", [E1, pytest.param(E7, marks=pytest.mark.sanity)], ids=combo_id
+)
 def test_maintainer_does_not_bypass_a_disabled_project(
     gate_context, verified_maintainer_client, combo
 ):
