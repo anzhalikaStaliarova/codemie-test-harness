@@ -24,7 +24,9 @@ from codemie_sdk.models.analytics import (
 
 
 @pytest.mark.smoke
+@pytest.mark.sanity
 @pytest.mark.cli_analytics
+@pytest.mark.requires_capability("features:cliAnalytics")
 @pytest.mark.oss_standalone
 @pytest.mark.api
 def test_get_cli_analytics_cost(analytics_utils, cli_analytics_enabled):
@@ -36,7 +38,9 @@ def test_get_cli_analytics_cost(analytics_utils, cli_analytics_enabled):
 
 
 @pytest.mark.smoke
+@pytest.mark.sanity
 @pytest.mark.cli_analytics
+@pytest.mark.requires_capability("features:cliAnalytics")
 @pytest.mark.oss_standalone
 @pytest.mark.api
 def test_get_cli_analytics_sessions(analytics_utils, cli_analytics_enabled):

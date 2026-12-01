@@ -55,7 +55,6 @@ def replayed_sessions(
     return seeds
 
 
-@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.oss_standalone
 @pytest.mark.api

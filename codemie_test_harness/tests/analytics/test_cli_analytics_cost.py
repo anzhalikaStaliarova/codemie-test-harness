@@ -61,7 +61,6 @@ def test_total_cost_is_tokens_priced_at_catalog(
     )
 
 
-@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.oss_standalone
 @pytest.mark.api
@@ -95,7 +94,6 @@ def test_cost_by_user_is_each_users_tokens_priced_at_catalog(
         )
 
 
-@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.oss_standalone
 @pytest.mark.api

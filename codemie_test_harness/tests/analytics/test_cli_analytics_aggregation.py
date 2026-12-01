@@ -116,7 +116,6 @@ def test_session_list_matches_seeded_sessions(
     )
 
 
-@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.oss_standalone
 @pytest.mark.api

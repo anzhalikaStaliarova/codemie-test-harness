@@ -50,7 +50,7 @@ suite.
 |---|---|---|
 | `api` | `codemie_test_harness/tests/` (all areas except `ui/`) | API / integration tests against a deployed stand |
 | `ui` | `codemie_test_harness/tests/ui/` | Playwright UI tests |
-| `sanity` | marker, across areas | assistants / workflows / datasources without integrations; the only suite that needs no integration settings |
+| `sanity` | marker, across areas | assistants / workflows / datasources without integrations, and CLI Analytics read and ingest checks as the harness account (they declare `requires_capability("features:cliAnalytics")`); the only suite that needs no integration settings |
 | `smoke` | marker, across areas | quick checks for local development |
 | `enterprise` | marker, across areas | enterprise-only features |
 | `prod_regression` | marker, `ui` only | UI tests safe to run on PROD with a regular user or admin (not a maintainer); run with `-m "ui and prod_regression"`. Never on `budget`, `cli_analytics`, `auditor` or `aice` tests |

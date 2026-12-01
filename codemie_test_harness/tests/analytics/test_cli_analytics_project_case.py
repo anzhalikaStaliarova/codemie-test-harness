@@ -51,7 +51,6 @@ pytestmark = [
 ]
 
 
-@pytest.mark.sanity
 def test_project_written_in_another_case_is_stored_under_the_stored_project(
     project_world,
 ):

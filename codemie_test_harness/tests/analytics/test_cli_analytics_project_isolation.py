@@ -66,7 +66,6 @@ def _filters(project_name: str) -> dict:
     return {"projects": project_name, **day_window().params()}
 
 
-@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.oss_standalone
 @pytest.mark.api

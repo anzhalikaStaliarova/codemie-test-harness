@@ -191,7 +191,6 @@ def test_inline_slash_skill_row_has_its_own_run_tokens_and_cost(
     assert_that(detail["skill_count"], is_(1), "skill count")
 
 
-@pytest.mark.sanity
 @pytest.mark.cli_analytics
 @pytest.mark.api
 def test_foreground_slash_fork_row_takes_its_own_requests(

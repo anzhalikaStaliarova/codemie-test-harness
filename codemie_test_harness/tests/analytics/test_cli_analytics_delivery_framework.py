@@ -39,6 +39,7 @@ def framework_sessions(analytics_utils, cli_analytics_project):
 
 
 @pytest.mark.cli_analytics
+@pytest.mark.requires_capability("features:cliAnalytics")
 @pytest.mark.oss_standalone
 @pytest.mark.parametrize("skill, expected_label", DELIVERY_FRAMEWORK_CASES)
 @pytest.mark.api
