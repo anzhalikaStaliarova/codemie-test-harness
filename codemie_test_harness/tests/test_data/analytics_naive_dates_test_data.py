@@ -17,8 +17,6 @@
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 
-import pytest
-
 # Endpoints that filter by start_date/end_date; the first five are the CLI Analytics
 # summary endpoints, the rest cover the shared query models of the other routers.
 DATE_FILTERED_ENDPOINTS = [
@@ -30,7 +28,7 @@ DATE_FILTERED_ENDPOINTS = [
     "/v1/analytics/cli-insights-weekday-pattern",
     "/v1/analytics/summaries",
     "/v1/analytics/projects-spending",
-    pytest.param("/v1/analytics/cli-analytics/overview", marks=pytest.mark.sanity),
+    "/v1/analytics/cli-analytics/overview",
     "/v1/analytics/cli-analytics/tools",
 ]
 
